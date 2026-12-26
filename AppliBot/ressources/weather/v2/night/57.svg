@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 57: Freezing Drizzle: Dense intensity (Night)">
+  <title>WMO 57: Freezing Drizzle: Dense intensity (Night)</title>
+  <path d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#475569" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#0EA5E9" stroke-width="2.4" stroke-linecap="round">
+    <line x1="22" y1="48" x2="20" y2="53"/>
+    <line x1="29" y1="49" x2="27" y2="54"/>
+    <line x1="36" y1="48" x2="34" y2="53"/>
+    <line x1="43" y1="49" x2="41" y2="54"/>
+  </g>
+  <g fill="#06B6D4">
+    <circle cx="23" cy="52" r="2.2"/>
+    <circle cx="32" cy="55" r="2.2"/>
+    <circle cx="41" cy="52" r="2.2"/>
+  </g>
+</svg>

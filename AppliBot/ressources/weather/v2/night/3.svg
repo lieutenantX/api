@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 3: Overcast (Night)">
+  <title>WMO 3: Overcast (Night)</title>
+  <path d="M22 36h22a8 8 0 0 0 1.1-15.9A10.5 10.5 0 0 0 25 18a8.5 8.5 0 0 0-3 18Z" fill="#475569" stroke="#334155" stroke-width="1.8" stroke-linejoin="round" transform="translate(4,-4)"/>
+  <path d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#475569" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+</svg>

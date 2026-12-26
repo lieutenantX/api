@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 56: Freezing Drizzle: Light (Day)">
+  <title>WMO 56: Freezing Drizzle: Light (Day)</title>
+  <path d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round">
+    <line x1="28" y1="49" x2="26.5" y2="53"/>
+    <line x1="36" y1="49" x2="34.5" y2="53"/>
+  </g>
+  <g fill="#06B6D4">
+    <circle cx="23" cy="52" r="2.2"/>
+    <circle cx="32" cy="55" r="2.2"/>
+    <circle cx="41" cy="52" r="2.2"/>
+  </g>
+</svg>

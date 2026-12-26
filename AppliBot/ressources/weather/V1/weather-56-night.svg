@@ -1,0 +1,40 @@
+﻿<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient56Night" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#A2B9D3"/>
+            <stop offset="50%" stop-color="#5A7CA6"/>
+            <stop offset="100%" stop-color="#2C3E5C"/>
+        </linearGradient>
+    </defs>
+    <!-- Nuage principal rÃ©aliste -->
+    <path d="M15 20a6 6 0 0 1 11.671-1.963A6 6 0 0 1 26 28H17a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 15 20z" fill="url(#cloudGradient56Night)" stroke="#C8E6C9" stroke-width="1" transform="scale(1.5) translate(4, -6)"/>
+    <!-- Nuages secondaires -->
+    <path d="M20 24a4 4 0 0 1 7.781-1.309A4 4 0 0 1 27 30H22a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 20 24z" fill="url(#cloudGradient56Night)" stroke="#C8E6C9" stroke-width="1" transform="scale(1.0) translate(-2, -4)"/>
+    <path d="M25 26a4 4 0 0 1 7.781-1.309A4 4 0 0 1 32 32H27a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 25 26z" fill="url(#cloudGradient56Night)" stroke="#C8E6C9" stroke-width="1" transform="scale(1.0) translate(18, -4)"/>
+    <!-- Bruine verglaÃ§ante lÃ©gÃ¨re -->
+    <g fill="#81D4FA" opacity="0.7">
+        <circle cx="24" cy="44" r="1"/>
+        <circle cx="32" cy="48" r="1"/>
+        <circle cx="40" cy="46" r="1"/>
+        <circle cx="28" cy="52" r="1"/>
+        <circle cx="36" cy="42" r="1"/>
+    </g>
+    <!-- Cristaux de glace lÃ©gers -->
+    <g fill="#E8F5E8" opacity="0.6">
+        <circle cx="26" cy="46" r="0.8"/>
+        <circle cx="34" cy="44" r="0.8"/>
+        <circle cx="38" cy="50" r="0.8"/>
+        <circle cx="30" cy="40" r="0.8"/>
+    </g>
+    <!-- Petits flocons de givre -->
+    <g fill="#E8F5E8" stroke="#A5D6A7" stroke-width="0.8" opacity="0.5">
+        <g transform="translate(22, 50)">
+            <path d="M0,-1.5 L0,1.5 M-1.5,0 L1.5,0 M-1,-1 L1,1 M-1,1 L1,-1" stroke="#A5D6A7" stroke-width="0.8" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.5" fill="#F1F8E9"/>
+        </g>
+        <g transform="translate(38, 48)">
+            <path d="M0,-1.5 L0,1.5 M-1.5,0 L1.5,0 M-1,-1 L1,1 M-1,1 L1,-1" stroke="#A5D6A7" stroke-width="0.8" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.5" fill="#F1F8E9"/>
+        </g>
+    </g>
+</svg>

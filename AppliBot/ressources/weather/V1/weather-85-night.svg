@@ -1,0 +1,61 @@
+﻿<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient85Night" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#D6E6F7"/>
+            <stop offset="50%" stop-color="#B5C1CC"/>
+            <stop offset="100%" stop-color="#7CA0C7"/>
+        </linearGradient>
+    </defs>
+    <!-- Nuage principal rÃ©aliste -->
+    <path d="M10 16a6 6 0 0 1 11.671-1.963A6 6 0 0 1 21 24H12a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 10 16z" fill="url(#cloudGradient85Night)" stroke="#7CA0C7" stroke-width="1" transform="scale(1.8) translate(2, -8)"/>
+    <!-- Nuages secondaires -->
+    <path d="M15 20a4 4 0 0 1 7.781-1.309A4 4 0 0 1 22 26H17a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 15 20z" fill="url(#cloudGradient85Night)" stroke="#7CA0C7" stroke-width="1" transform="scale(1.2) translate(-5, -3)"/>
+    <path d="M20 22a4 4 0 0 1 7.781-1.309A4 4 0 0 1 27 28H22a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 20 22z" fill="url(#cloudGradient85Night)" stroke="#7CA0C7" stroke-width="1" transform="scale(1.2) translate(15, -3)"/>
+    <!-- Averses de neige lÃ©gÃ¨res (flocons groupÃ©s) -->
+    <g fill="#F8FCFF" stroke="" stroke-width="1.2">
+        <!-- Groupe 1 -->
+        <g opacity="0.9" transform="translate(19, 40)">
+            <path d="M0,-3 L0,3 M-3,0 L3,0 M-2.1,-2.1 L2.1,2.1 M-2.1,2.1 L2.1,-2.1" stroke="" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="1" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.6"/>
+        </g>
+        <g opacity="0.85" transform="translate(31, 36)">
+            <path d="M0,-2.8 L0,2.8 M-2.8,0 L2.8,0 M-2,-2 L2,2 M-2,2 L2,-2" stroke="" stroke-width="1.1" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.9" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.5"/>
+        </g>
+        <g opacity="0.8" transform="translate(24, 51)">
+            <path d="M0,-3.2 L0,3.2 M-3.2,0 L3.2,0 M-2.3,-2.3 L2.3,2.3 M-2.3,2.3 L2.3,-2.3" stroke="" stroke-width="1.3" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="1.1" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.6"/>
+        </g>
+        <!-- Groupe 2 -->
+        <g opacity="0.75" transform="translate(44, 41)">
+            <path d="M0,-2.5 L0,2.5 M-2.5,0 L2.5,0 M-1.8,-1.8 L1.8,1.8 M-1.8,1.8 L1.8,-1.8" stroke="" stroke-width="1" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.8" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.4"/>
+        </g>
+        <g opacity="0.7" transform="translate(37, 55)">
+            <path d="M0,-2.2 L0,2.2 M-2.2,0 L2.2,0 M-1.6,-1.6 L1.6,1.6 M-1.6,1.6 L1.6,-1.6" stroke="" stroke-width="0.9" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.7" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.4"/>
+        </g>
+        <!-- Groupe 3 (ajoutÃ©) -->
+        <g opacity="0.65" transform="translate(14, 49)">
+            <path d="M0,-2 L0,2 M-2,0 L2,0 M-1.4,-1.4 L1.4,1.4 M-1.4,1.4 L1.4,-1.4" stroke="" stroke-width="0.8" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.6" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.3"/>
+        </g>
+        <g opacity="0.6" transform="translate(49, 58)">
+            <path d="M0,-1.8 L0,1.8 M-1.8,0 L1.8,0 M-1.3,-1.3 L1.3,1.3 M-1.3,1.3 L1.3,-1.3" stroke="" stroke-width="0.7" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.5" fill="#F8F9FA" stroke="#B0BEC5" stroke-width="0.3"/>
+        </g>
+    </g>
+    <!-- Flocons plus petits dispersÃ©s -->
+    <g fill="#F8FCFF" opacity="0.6">
+        <circle cx="21" cy="43" r="0.8"/>
+        <circle cx="33" cy="46" r="0.7"/>
+        <circle cx="27" cy="56" r="0.8"/>
+        <circle cx="42" cy="47" r="0.6"/>
+        <circle cx="39" cy="59" r="0.7"/>
+        <circle cx="16" cy="53" r="0.6"/>
+        <circle cx="35" cy="61" r="0.5"/>
+        <circle cx="52" cy="49" r="0.6"/>
+        <circle cx="11" cy="55" r="0.5"/>
+        <circle cx="46" cy="52" r="0.5"/>
+    </g>
+</svg>

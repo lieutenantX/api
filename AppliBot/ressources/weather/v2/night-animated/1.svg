@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 1: Mainly clear (Night Animated)">
+  <title>WMO 1: Mainly clear (Night Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .pulse { transform-origin: 32px 32px; animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.85; transform: scale(0.96); } }
+    .star1 { animation: twinkle 2.4s ease-in-out infinite; }
+    .star2 { animation: twinkle 2.4s ease-in-out 0.8s infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+  <g transform="translate(14, -4) scale(0.72)">
+    <g class="pulse">
+      <path d="M36 16a15 15 0 1 0 12 24A12.5 12.5 0 0 1 36 16Z" fill="#FDE047" stroke="#EAB308" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g fill="#FEF08A">
+    <circle class="star1" cx="14" cy="16" r="1.5"/>
+    <circle class="star2" cx="52" cy="22" r="1.2"/>
+  </g>
+  <path class="float" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#64748B" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+</svg>

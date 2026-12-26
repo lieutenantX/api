@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 73: Snow fall: Moderate (Day)">
+  <title>WMO 73: Snow fall: Moderate (Day)</title>
+  <path d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#CBD5E1" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+  <g>
+    <circle cx="23" cy="50" r="2.6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="32" cy="54" r="2.6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="41" cy="50" r="2.6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  </g>
+</svg>

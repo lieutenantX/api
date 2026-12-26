@@ -1,0 +1,32 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient82" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#BDBDBD"/>
+            <stop offset="50%" stop-color="#9E9E9E"/>
+            <stop offset="100%" stop-color="#757575"/>
+        </linearGradient>
+    </defs>
+    <!-- Nuage principal réaliste plus gros -->
+    <path d="M8 14a6 6 0 0 1 11.671-1.963A6 6 0 0 1 19 22H10a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 8 14z" fill="url(#cloudGradient82)" stroke="#424242" stroke-width="1" transform="scale(2.0) translate(3, -3)"/>
+    <!-- Nuages secondaires plus denses -->
+    <path d="M12 18a4 4 0 0 1 7.781-1.309A4 4 0 0 1 19 24H14a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 12 18z" fill="url(#cloudGradient82)" stroke="#424242" stroke-width="1" transform="scale(1.4) translate(-5, 4)"/>
+    <path d="M17 20a4 4 0 0 1 7.781-1.309A4 4 0 0 1 24 26H19a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 17 20z" fill="url(#cloudGradient82)" stroke="#424242" stroke-width="1" transform="scale(1.4) translate(17, 3)"/>
+    <!-- Averses violentes (pluie très dense) -->
+    <g stroke="#0D47A1" stroke-width="3.5" stroke-linecap="round">
+        <!-- Groupe 1 - répartition équilibrée -->
+        <line x1="10" y1="40" x2="8" y2="56"/>
+        <line x1="16" y1="40" x2="14" y2="56"/>
+        <line x1="22" y1="41" x2="20" y2="57"/>
+        <line x1="28" y1="41" x2="26" y2="57"/>
+        <line x1="34" y1="40" x2="32" y2="56"/>
+        <line x1="40" y1="40" x2="38" y2="56"/>
+        <!-- Groupe 2 - densité supplémentaire -->
+        <line x1="46" y1="42" x2="44" y2="60"/>
+        <line x1="52" y1="41" x2="50" y2="59"/>
+        <!-- Lignes supplémentaires pour effet violent -->
+        <line x1="13" y1="44" x2="11" y2="62"/>
+        <line x1="25" y1="45" x2="23" y2="63"/>
+        <line x1="37" y1="46" x2="35" y2="64"/>
+        <line x1="49" y1="47" x2="47" y2="65"/>
+    </g>
+</svg>

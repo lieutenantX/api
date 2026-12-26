@@ -1,0 +1,45 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient66" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#E8F5E8"/>
+            <stop offset="50%" stop-color="#D0F0D0"/>
+            <stop offset="100%" stop-color="#C8E6C9"/>
+        </linearGradient>
+    </defs>
+    <!-- Nuage principal réaliste -->
+    <path d="M10 16a6 6 0 0 1 11.671-1.963A6 6 0 0 1 21 24H12a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 10 16z" fill="url(#cloudGradient66)" stroke="#81C784" stroke-width="1" transform="scale(1.8) translate(2, -3)"/>
+    <!-- Nuages secondaires -->
+    <path d="M15 20a4 4 0 0 1 7.781-1.309A4 4 0 0 1 22 26H17a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 15 20z" fill="url(#cloudGradient66)" stroke="#81C784" stroke-width="1" transform="scale(1.2) translate(-5, 4)"/>
+    <path d="M20 22a4 4 0 0 1 7.781-1.309A4 4 0 0 1 27 28H22a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 20 22z" fill="url(#cloudGradient66)" stroke="#81C784" stroke-width="1" transform="scale(1.2) translate(15, 4)"/>
+    <!-- Pluie verglaçante légère -->
+    <g stroke="#29B6F6" stroke-width="2" stroke-linecap="round" opacity="0.8">
+        <line x1="24" y1="42" x2="22" y2="50"/>
+        <line x1="32" y1="40" x2="30" y2="48"/>
+        <line x1="40" y1="44" x2="38" y2="52"/>
+        <line x1="28" y1="48" x2="26" y2="56"/>
+        <line x1="36" y1="46" x2="34" y2="54"/>
+    </g>
+    <!-- Cristaux de glace sur les gouttes -->
+    <g fill="#E3F2FD" opacity="0.7">
+        <circle cx="23" cy="46" r="1"/>
+        <circle cx="31" cy="44" r="1"/>
+        <circle cx="39" cy="48" r="1"/>
+        <circle cx="27" cy="52" r="1"/>
+        <circle cx="35" cy="50" r="1"/>
+    </g>
+    <!-- Flocons de givre légers -->
+    <g fill="#E8F5E8" stroke="#66BB6A" stroke-width="0.8" opacity="0.6">
+        <g transform="translate(20, 54)">
+            <path d="M0,-1.5 L0,1.5 M-1.5,0 L1.5,0 M-1,-1 L1,1 M-1,1 L1,-1" stroke="#66BB6A" stroke-width="0.8" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.5" fill="#F1F8E9"/>
+        </g>
+        <g transform="translate(42, 50)">
+            <path d="M0,-1.5 L0,1.5 M-1.5,0 L1.5,0 M-1,-1 L1,1 M-1,1 L1,-1" stroke="#66BB6A" stroke-width="0.8" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.5" fill="#F1F8E9"/>
+        </g>
+        <g transform="translate(32, 58)">
+            <path d="M0,-1.2 L0,1.2 M-1.2,0 L1.2,0 M-0.8,-0.8 L0.8,0.8 M-0.8,0.8 L0.8,-0.8" stroke="#66BB6A" stroke-width="0.7" stroke-linecap="round"/>
+            <circle cx="0" cy="0" r="0.4" fill="#F1F8E9"/>
+        </g>
+    </g>
+</svg>

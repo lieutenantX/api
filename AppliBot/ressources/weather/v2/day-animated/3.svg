@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 3: Overcast (Day Animated)">
+  <title>WMO 3: Overcast (Day Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .spin { transform-origin: 32px 32px; animation: spin 16s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+  <path d="M22 36h22a8 8 0 0 0 1.1-15.9A10.5 10.5 0 0 0 25 18a8.5 8.5 0 0 0-3 18Z" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" transform="translate(4,-4)"/>
+  <path class="float" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#CBD5E1" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+</svg>

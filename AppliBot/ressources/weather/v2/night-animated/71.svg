@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 71: Snow fall: Slight (Night Animated)">
+  <title>WMO 71: Snow fall: Slight (Night Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .pulse { transform-origin: 32px 32px; animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.85; transform: scale(0.96); } }
+    .star1 { animation: twinkle 2.4s ease-in-out infinite; }
+    .star2 { animation: twinkle 2.4s ease-in-out 0.8s infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .snow1 { animation: snow 2.8s ease-in-out infinite; }
+    .snow2 { animation: snow 2.8s ease-in-out 0.9s infinite; }
+    .snow3 { animation: snow 2.8s ease-in-out 1.8s infinite; }
+    @keyframes snow { 0% { transform: translateY(-3px) translateX(0); opacity: 0; } 25% { opacity: 1; } 50% { transform: translateY(1px) translateX(2px); } 85% { opacity: 1; } 100% { transform: translateY(5px) translateX(-1px); opacity: 0; } }
+  </style>
+  <path class="float" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#64748B" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+  <g>
+    <circle class="snow1" cx="26" cy="51" r="2.6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle class="snow2" cx="38" cy="51" r="2.6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  </g>
+</svg>

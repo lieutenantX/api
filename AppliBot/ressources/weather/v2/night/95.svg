@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 95: Thunderstorm: Slight or moderate (Night)">
+  <title>WMO 95: Thunderstorm: Slight or moderate (Night)</title>
+  <path transform="translate(0,-2)" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#334155" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="33,38 25,50 31,50 28,60 40,46 33.5,46" fill="#FACC15" stroke="#CA8A04" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

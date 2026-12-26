@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 75: Snow fall: Heavy intensity (Day)">
+  <title>WMO 75: Snow fall: Heavy intensity (Day)</title>
+  <path d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#94A3B8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  <g>
+    <circle cx="21" cy="49" r="2.5" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="29" cy="55" r="2.5" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="37" cy="49" r="2.5" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="44" cy="55" r="2.5" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  </g>
+</svg>

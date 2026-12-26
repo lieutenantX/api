@@ -1,0 +1,198 @@
+{
+  "0": {
+    "description": "Clear sky",
+    "day": "day/0.svg",
+    "night": "night/0.svg",
+    "day_animated": "day-animated/0.svg",
+    "night_animated": "night-animated/0.svg"
+  },
+  "1": {
+    "description": "Mainly clear",
+    "day": "day/1.svg",
+    "night": "night/1.svg",
+    "day_animated": "day-animated/1.svg",
+    "night_animated": "night-animated/1.svg"
+  },
+  "2": {
+    "description": "Partly cloudy",
+    "day": "day/2.svg",
+    "night": "night/2.svg",
+    "day_animated": "day-animated/2.svg",
+    "night_animated": "night-animated/2.svg"
+  },
+  "3": {
+    "description": "Overcast",
+    "day": "day/3.svg",
+    "night": "night/3.svg",
+    "day_animated": "day-animated/3.svg",
+    "night_animated": "night-animated/3.svg"
+  },
+  "45": {
+    "description": "Fog",
+    "day": "day/45.svg",
+    "night": "night/45.svg",
+    "day_animated": "day-animated/45.svg",
+    "night_animated": "night-animated/45.svg"
+  },
+  "48": {
+    "description": "Depositing rime fog",
+    "day": "day/48.svg",
+    "night": "night/48.svg",
+    "day_animated": "day-animated/48.svg",
+    "night_animated": "night-animated/48.svg"
+  },
+  "51": {
+    "description": "Drizzle: Light",
+    "day": "day/51.svg",
+    "night": "night/51.svg",
+    "day_animated": "day-animated/51.svg",
+    "night_animated": "night-animated/51.svg"
+  },
+  "53": {
+    "description": "Drizzle: Moderate",
+    "day": "day/53.svg",
+    "night": "night/53.svg",
+    "day_animated": "day-animated/53.svg",
+    "night_animated": "night-animated/53.svg"
+  },
+  "55": {
+    "description": "Drizzle: Dense intensity",
+    "day": "day/55.svg",
+    "night": "night/55.svg",
+    "day_animated": "day-animated/55.svg",
+    "night_animated": "night-animated/55.svg"
+  },
+  "56": {
+    "description": "Freezing Drizzle: Light",
+    "day": "day/56.svg",
+    "night": "night/56.svg",
+    "day_animated": "day-animated/56.svg",
+    "night_animated": "night-animated/56.svg"
+  },
+  "57": {
+    "description": "Freezing Drizzle: Dense intensity",
+    "day": "day/57.svg",
+    "night": "night/57.svg",
+    "day_animated": "day-animated/57.svg",
+    "night_animated": "night-animated/57.svg"
+  },
+  "61": {
+    "description": "Rain: Slight",
+    "day": "day/61.svg",
+    "night": "night/61.svg",
+    "day_animated": "day-animated/61.svg",
+    "night_animated": "night-animated/61.svg"
+  },
+  "63": {
+    "description": "Rain: Moderate",
+    "day": "day/63.svg",
+    "night": "night/63.svg",
+    "day_animated": "day-animated/63.svg",
+    "night_animated": "night-animated/63.svg"
+  },
+  "65": {
+    "description": "Rain: Heavy intensity",
+    "day": "day/65.svg",
+    "night": "night/65.svg",
+    "day_animated": "day-animated/65.svg",
+    "night_animated": "night-animated/65.svg"
+  },
+  "66": {
+    "description": "Freezing Rain: Light",
+    "day": "day/66.svg",
+    "night": "night/66.svg",
+    "day_animated": "day-animated/66.svg",
+    "night_animated": "night-animated/66.svg"
+  },
+  "67": {
+    "description": "Freezing Rain: Heavy intensity",
+    "day": "day/67.svg",
+    "night": "night/67.svg",
+    "day_animated": "day-animated/67.svg",
+    "night_animated": "night-animated/67.svg"
+  },
+  "71": {
+    "description": "Snow fall: Slight",
+    "day": "day/71.svg",
+    "night": "night/71.svg",
+    "day_animated": "day-animated/71.svg",
+    "night_animated": "night-animated/71.svg"
+  },
+  "73": {
+    "description": "Snow fall: Moderate",
+    "day": "day/73.svg",
+    "night": "night/73.svg",
+    "day_animated": "day-animated/73.svg",
+    "night_animated": "night-animated/73.svg"
+  },
+  "75": {
+    "description": "Snow fall: Heavy intensity",
+    "day": "day/75.svg",
+    "night": "night/75.svg",
+    "day_animated": "day-animated/75.svg",
+    "night_animated": "night-animated/75.svg"
+  },
+  "77": {
+    "description": "Snow grains",
+    "day": "day/77.svg",
+    "night": "night/77.svg",
+    "day_animated": "day-animated/77.svg",
+    "night_animated": "night-animated/77.svg"
+  },
+  "80": {
+    "description": "Rain showers: Slight",
+    "day": "day/80.svg",
+    "night": "night/80.svg",
+    "day_animated": "day-animated/80.svg",
+    "night_animated": "night-animated/80.svg"
+  },
+  "81": {
+    "description": "Rain showers: Moderate",
+    "day": "day/81.svg",
+    "night": "night/81.svg",
+    "day_animated": "day-animated/81.svg",
+    "night_animated": "night-animated/81.svg"
+  },
+  "82": {
+    "description": "Rain showers: Violent",
+    "day": "day/82.svg",
+    "night": "night/82.svg",
+    "day_animated": "day-animated/82.svg",
+    "night_animated": "night-animated/82.svg"
+  },
+  "85": {
+    "description": "Snow showers: Slight",
+    "day": "day/85.svg",
+    "night": "night/85.svg",
+    "day_animated": "day-animated/85.svg",
+    "night_animated": "night-animated/85.svg"
+  },
+  "86": {
+    "description": "Snow showers: Heavy",
+    "day": "day/86.svg",
+    "night": "night/86.svg",
+    "day_animated": "day-animated/86.svg",
+    "night_animated": "night-animated/86.svg"
+  },
+  "95": {
+    "description": "Thunderstorm: Slight or moderate",
+    "day": "day/95.svg",
+    "night": "night/95.svg",
+    "day_animated": "day-animated/95.svg",
+    "night_animated": "night-animated/95.svg"
+  },
+  "96": {
+    "description": "Thunderstorm with slight hail",
+    "day": "day/96.svg",
+    "night": "night/96.svg",
+    "day_animated": "day-animated/96.svg",
+    "night_animated": "night-animated/96.svg"
+  },
+  "99": {
+    "description": "Thunderstorm with heavy hail",
+    "day": "day/99.svg",
+    "night": "night/99.svg",
+    "day_animated": "day-animated/99.svg",
+    "night_animated": "night-animated/99.svg"
+  }
+}

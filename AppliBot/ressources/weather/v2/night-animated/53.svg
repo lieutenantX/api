@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 53: Drizzle: Moderate (Night Animated)">
+  <title>WMO 53: Drizzle: Moderate (Night Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .pulse { transform-origin: 32px 32px; animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.85; transform: scale(0.96); } }
+    .star1 { animation: twinkle 2.4s ease-in-out infinite; }
+    .star2 { animation: twinkle 2.4s ease-in-out 0.8s infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .drop1 { animation: fall 1.6s linear infinite; }
+    .drop2 { animation: fall 1.6s linear 0.5s infinite; }
+    .drop3 { animation: fall 1.6s linear 1.0s infinite; }
+    @keyframes fall { 0% { transform: translateY(-3px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(5px); opacity: 0; } }
+  </style>
+  <path class="float" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#64748B" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round">
+    <line class="drop1" x1="24" y1="49" x2="22.5" y2="53"/>
+    <line class="drop2" x1="32" y1="49" x2="30.5" y2="53"/>
+    <line class="drop3" x1="40" y1="49" x2="38.5" y2="53"/>
+  </g>
+</svg>

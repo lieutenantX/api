@@ -1,0 +1,50 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient99" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#424242"/>
+            <stop offset="50%" stop-color="#212121"/>
+            <stop offset="100%" stop-color="#000000"/>
+        </linearGradient>
+    </defs>
+    <!-- Nuages d'orage très sombres et menaçants -->
+    <path d="M6 12a6 6 0 0 1 11.671-1.963A6 6 0 0 1 17 20H8a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 6 12z" fill="url(#cloudGradient99)" stroke="#000000" stroke-width="1" transform="scale(2.3) translate(2, -5)"/>
+    <!-- Nuages secondaires très denses -->
+    <path d="M10 16a4 4 0 0 1 7.781-1.309A4 4 0 0 1 17 22H12a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 10 16z" fill="url(#cloudGradient99)" stroke="#000000" stroke-width="1" transform="scale(1.6) translate(-7, 1)"/>
+    <path d="M15 18a4 4 0 0 1 7.781-1.309A4 4 0 0 1 22 24H17a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 15 18z" fill="url(#cloudGradient99)" stroke="#000000" stroke-width="1" transform="scale(1.6) translate(14, -1)"/>
+    <!-- Éclair multiple et intense -->
+    <path d="M28 34 L24 44 L30 44 L26 54 L32 42 L28 42 Z" fill="#FFD93B" stroke="#FF8F00" stroke-width="1.5"/>
+    <path d="M38 36 L34 46 L40 46 L36 56 L42 44 L38 44 Z" fill="#FFF176" stroke="#FFA000" stroke-width="1" opacity="0.8"/>
+    <!-- Pluie d'orage intense -->
+    <g stroke="#0D47A1" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
+        <line x1="16" y1="36" x2="14" y2="48"/>
+        <line x1="20" y1="38" x2="18" y2="50"/>
+        <line x1="46" y1="36" x2="44" y2="48"/>
+        <line x1="50" y1="40" x2="48" y2="52"/>
+    </g>
+    <!-- Grêle forte et dense -->
+    <g fill="#F8F9FA" stroke="#2196F3" stroke-width="1.5" opacity="0.95">
+        <circle cx="22" cy="38" r="3"/>
+        <circle cx="34" cy="42" r="2.8"/>
+        <circle cx="18" cy="44" r="2.5"/>
+        <circle cx="40" cy="46" r="3.2"/>
+        <circle cx="46" cy="50" r="2.9"/>
+        <circle cx="14" cy="52" r="2.3"/>
+        <circle cx="52" cy="48" r="2.6"/>
+        <circle cx="26" cy="54" r="2.4"/>
+        <circle cx="38" cy="56" r="2.8"/>
+    </g>
+    <!-- Grêlons moyens supplémentaires -->
+    <g fill="#E1F5FE" stroke="#1976D2" stroke-width="1" opacity="0.8">
+        <circle cx="24" cy="40" r="1.8"/>
+        <circle cx="36" cy="44" r="2"/>
+        <circle cx="16" cy="46" r="1.5"/>
+        <circle cx="42" cy="48" r="1.9"/>
+        <circle cx="32" cy="52" r="1.7"/>
+        <circle cx="48" cy="54" r="1.8"/>
+        <circle cx="12" cy="56" r="1.4"/>
+        <circle cx="54" cy="52" r="1.6"/>
+        <circle cx="28" cy="58" r="1.6"/>
+        <circle cx="44" cy="60" r="1.8"/>
+        <circle cx="20" cy="60" r="1.5"/>
+    </g>
+</svg>

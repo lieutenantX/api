@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 96: Thunderstorm with slight hail (Day Animated)">
+  <title>WMO 96: Thunderstorm with slight hail (Day Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .spin { transform-origin: 32px 32px; animation: spin 16s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .bolt { animation: flash 2.2s infinite; }
+    @keyframes flash { 0%, 75%, 100% { opacity: 1; } 78% { opacity: 0.15; } 82% { opacity: 1; } 86% { opacity: 0.2; } 90% { opacity: 1; } }
+    .rain1 { animation: rain 1.1s linear infinite; }
+    .rain2 { animation: rain 1.1s linear 0.35s infinite; }
+    .rain3 { animation: rain 1.1s linear 0.7s infinite; }
+    @keyframes rain { 0% { transform: translate(2px, -4px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(-3px, 6px); opacity: 0; } }
+  </style>
+  <path class="float" transform="translate(0,-2)" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#94A3B8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  <polygon class="bolt" points="33,38 25,50 31,50 28,60 40,46 33.5,46" fill="#FACC15" stroke="#CA8A04" stroke-width="1.5" stroke-linejoin="round"/>
+  <g fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5">
+    <polygon class="rain1" points="22,49 24.5,52 22,55 19.5,52"/>
+    <polygon class="rain2" points="42,49 44.5,52 42,55 39.5,52"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 77: Snow grains (Day Animated)">
+  <title>WMO 77: Snow grains (Day Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .spin { transform-origin: 32px 32px; animation: spin 16s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .snow1 { animation: snow 2.8s ease-in-out infinite; }
+    .snow2 { animation: snow 2.8s ease-in-out 0.9s infinite; }
+    .snow3 { animation: snow 2.8s ease-in-out 1.8s infinite; }
+    @keyframes snow { 0% { transform: translateY(-3px) translateX(0); opacity: 0; } 25% { opacity: 1; } 50% { transform: translateY(1px) translateX(2px); } 85% { opacity: 1; } 100% { transform: translateY(5px) translateX(-1px); opacity: 0; } }
+  </style>
+  <path class="float" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#BAE6FD" stroke="#0EA5E9" stroke-width="1">
+    <circle class="snow1" cx="23" cy="50" r="1.8"/>
+    <circle class="snow2" cx="30" cy="54" r="1.8"/>
+    <circle class="snow3" cx="37" cy="50" r="1.8"/>
+    <circle class="snow1" cx="43" cy="54" r="1.8"/>
+  </g>
+</svg>

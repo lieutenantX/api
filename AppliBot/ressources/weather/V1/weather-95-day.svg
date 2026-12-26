@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient95" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#757575"/>
+            <stop offset="50%" stop-color="#424242"/>
+            <stop offset="100%" stop-color="#212121"/>
+        </linearGradient>
+    </defs>
+    <path d="M8 14a6 6 0 0 1 11.671-1.963A6 6 0 0 1 19 22H10a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 8 14z" fill="url(#cloudGradient95)" stroke="#212121" stroke-width="1" transform="scale(2.1) translate(1, -6)"/>
+    <path d="M12 18a4 4 0 0 1 7.781-1.309A4 4 0 0 1 19 24H14a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 12 18z" fill="url(#cloudGradient95)" stroke="#212121" stroke-width="1" transform="scale(1.5) translate(-8, 2)"/>
+    <path d="M17 20a4 4 0 0 1 7.781-1.309A4 4 0 0 1 24 26H19a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 17 20z" fill="url(#cloudGradient95)" stroke="#212121" stroke-width="1" transform="scale(1.5) translate(14, 0)"/>
+    <path d="M32 38 L28 48 L34 48 L30 58 L36 46 L32 46 Z" fill="#FFD93B" stroke="#FFA000" stroke-width="1"/>
+    <g stroke="#1565C0" stroke-width="2" stroke-linecap="round" opacity="0.8">
+        <line x1="20" y1="40" x2="18" y2="50"/>
+        <line x1="24" y1="42" x2="22" y2="52"/>
+        <line x1="40" y1="40" x2="38" y2="50"/>
+        <line x1="44" y1="44" x2="42" y2="54"/>
+    </g>
+</svg>

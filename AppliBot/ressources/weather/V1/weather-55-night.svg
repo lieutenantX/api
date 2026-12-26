@@ -1,0 +1,23 @@
+﻿<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="cloudGradient55Night" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8CA3C2"/>
+            <stop offset="50%" stop-color="#46618A"/>
+            <stop offset="100%" stop-color="#1B263B"/>
+        </linearGradient>
+    </defs>
+    <path d="M15 20a6 6 0 0 1 11.671-1.963A6 6 0 0 1 26 28H17a5 5 0 0 1-1.986-9.59A6.071 6.071 0 0 1 15 20z" fill="url(#cloudGradient55Night)" stroke="#B5C1CC" stroke-width="1" transform="scale(1.6) translate(4, -7)"/>
+    <path d="M20 24a4 4 0 0 1 7.781-1.309A4 4 0 0 1 27 30H22a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 20 24z" fill="url(#cloudGradient55Night)" stroke="#B5C1CC" stroke-width="1" transform="scale(1.1) translate(-2, -5)"/>
+    <path d="M25 26a4 4 0 0 1 7.781-1.309A4 4 0 0 1 32 32H27a3 3 0 0 1-1.324-6.393A4.047 4.047 0 0 1 25 26z" fill="url(#cloudGradient55Night)" stroke="#B5C1CC" stroke-width="1" transform="scale(1.1) translate(16, -5)"/>
+    <g fill="#1E88E5" opacity="0.9">
+        <circle cx="18" cy="42" r="2"/>
+        <circle cx="26" cy="46" r="2"/>
+        <circle cx="34" cy="44" r="2"/>
+        <circle cx="42" cy="48" r="2"/>
+        <circle cx="22" cy="52" r="2"/>
+        <circle cx="38" cy="52" r="2"/>
+        <circle cx="30" cy="40" r="2"/>
+        <circle cx="46" cy="44" r="2"/>
+        <circle cx="14" cy="48" r="2"/>
+    </g>
+</svg>

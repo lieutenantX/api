@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 0: Clear sky (Night)">
+  <title>WMO 0: Clear sky (Night)</title>
+  <g class="">
+    <path d="M36 16a15 15 0 1 0 12 24A12.5 12.5 0 0 1 36 16Z" fill="#FDE047" stroke="#EAB308" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <g fill="#FEF08A">
+    <circle class="star1" cx="47" cy="18" r="1.8"/>
+    <circle class="star2" cx="51" cy="26" r="1.2"/>
+    <circle class="star1" cx="16" cy="20" r="1.4"/>
+  </g>
+</svg>

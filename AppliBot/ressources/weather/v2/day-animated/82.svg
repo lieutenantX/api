@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="WMO 82: Rain showers: Violent (Day Animated)">
+  <title>WMO 82: Rain showers: Violent (Day Animated)</title>
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    .spin { transform-origin: 32px 32px; animation: spin 16s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .rain1 { animation: rain 1.1s linear infinite; }
+    .rain2 { animation: rain 1.1s linear 0.35s infinite; }
+    .rain3 { animation: rain 1.1s linear 0.7s infinite; }
+    @keyframes rain { 0% { transform: translate(2px, -4px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(-3px, 6px); opacity: 0; } }
+  </style>
+  <path class="float" d="M18 44h28a10 10 0 0 0 1.4-19.9A13 13 0 0 0 22.5 21a10.5 10.5 0 0 0-4.5 23Z" fill="#94A3B8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round">
+    <line class="rain1" x1="20" y1="47" x2="16.5" y2="56"/>
+    <line class="rain2" x1="28" y1="49" x2="24.5" y2="58"/>
+    <line class="rain3" x1="36" y1="47" x2="32.5" y2="56"/>
+    <line class="rain1" x1="44" y1="49" x2="40.5" y2="58"/>
+  </g>
+</svg>
